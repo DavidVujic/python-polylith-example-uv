@@ -19,3 +19,7 @@ my_gcp_function_project = "gcp function"
 [tool.polylith.projects.groups]
 messaging = ["message-api", "consumer_project"]
 functions = ["my_aws_lambda_project", "my_gcp_function_project"]
+
+[tool.polylith.projects.teams]
+api-team = ["messaging"]
+gcp-team = ["gcp function"]
