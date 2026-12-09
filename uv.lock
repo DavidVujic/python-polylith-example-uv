@@ -1049,7 +1049,7 @@ wheels = [
 
 [[package]]
 name = "polylith-cli"
-version = "1.57.1"
+version = "1.57.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyyaml" },
@@ -1057,9 +1057,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/da/58/4236f55e49fa119d67356a8a4a9db81039a190314844afdf3bd94c8c7e95/polylith_cli-1.57.1.tar.gz", hash = "sha256:9525671e533d401d342f157d7f99b13a5c154ed32310b6b55bb301e1cd112a06", size = 99930, upload-time = "2026-12-08T19:51:10.85Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/d0/4457bbfb4fde670c64011e8373d64012dc2a1e7e2b2ef6a43638e0a69915/polylith_cli-1.57.2.tar.gz", hash = "sha256:52214efd2e815908ebd54e74a23c5657b56042ddaeff660872517088a0dd4352", size = 99977, upload-time = "2026-12-09T19:09:58.261Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b2/b5/2faeeb6be6974770dea303bba7556ec37b7540b5e690e46c5251cedeb1ec/polylith_cli-1.57.1-py3-none-any.whl", hash = "sha256:99faa290a617f6ce7fe862e3672890f4269c17fdab579d902fcab44eadb36ff7", size = 170415, upload-time = "2026-12-08T19:51:09.816Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/b5/5c7952aab7ae8e6fcc0cbd493bbe20ac569bdb19420f5ee65595aee6de75/polylith_cli-1.57.2-py3-none-any.whl", hash = "sha256:bda0cb660519bad582470d6cac204a5c2530d0b7104dc4907859ccd086346643", size = 170456, upload-time = "2026-12-09T19:09:57.142Z" },
 ]
 
 [[package]]
@@ -1292,7 +1292,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "mypy", specifier = "~=2.1.0" },
-    { name = "polylith-cli", specifier = ">=1.57.1" },
+    { name = "polylith-cli", specifier = ">=1.57.2" },
     { name = "pytest", specifier = "~=9.0.3" },
     { name = "ruff", specifier = "~=0.15.16" },
 ]
